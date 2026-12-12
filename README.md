@@ -1,5 +1,9 @@
 <h1 align="center">Daniel Pérez Maury</h1>
 
+<p align="center">
+  <b>English</b> · <a href="https://github.com/dperezm92/dperezm92/blob/main/README.es.md">Español</a>
+</p>
+
 <h3 align="center">Software Engineer &amp; AI Engineer</h3>
 
 <p align="center">
@@ -156,6 +160,21 @@ Exploration of Microsoft AutoGen, local and cloud LLM providers, function callin
 ### Architecture research & adoption
 
 Ongoing technical exploration of declarative workflow architectures, AI framework capabilities, configurable operation catalogs and multi-tenant SaaS reference architectures. This research is distinct from production implementation experience.
+
+---
+
+## Engineering portfolio
+
+Six public architecture and engineering pattern studies, presented through documentation and diagrams, without executable code or proprietary implementations. Microsoft Agent Framework and n8n are complementary references for agentic execution and automation design.
+
+| Study | Focus |
+| :--- | :--- |
+| [Agentic Workflow Architecture](https://github.com/dperezm92/agentic-workflow-architecture) | Declarative workflows, typed contracts, publication and runtime governance. |
+| [AI Gateway Reference](https://github.com/dperezm92/ai-gateway-reference) | Multi-provider LLM integration, conversational context and governed tool execution. |
+| [Visual Workflow Authoring](https://github.com/dperezm92/visual-workflow-authoring) | Graph editors, schema-driven forms and typed connections. |
+| [Microsoft Agent Framework Lab](https://github.com/dperezm92/microsoft-agent-framework-lab) | Framework-native orchestration and architectural adoption patterns. |
+| [Multi-Tenant Reference Architecture](https://github.com/dperezm92/multi-tenant-reference-architecture) | Domain-independent SaaS architecture, isolation and tenant governance. |
+| [Agentic Engineering Knowledge Base](https://github.com/dperezm92/agentic-engineering-knowledge-base) | Engineering patterns, context engineering and spec-driven development. |
 
 ---
 
